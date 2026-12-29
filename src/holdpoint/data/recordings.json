@@ -1,0 +1,79 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "computer": "Ryzen 7 7700, RTX 5060 Ti 16 GB, 64 GB RAM",
+ "date": "2026-12-28",
+ "replies": {
+  "292131018cdf1e81ec02cbb7": {
+   "text": "{\"topic\":\"delivery\",\"urgent\":false,\"subject\":\"Delayed rain fly shipment\"}",
+   "seconds": 3.5
+  },
+  "ac74b73404dce3d4d37d638c": {
+   "text": "{\"reply\":\"Hi,\\nYour order Q‑31077 has been marked as lost because the tracking status hasn’t changed for more than seven days. We will send a replacement rain fly to you at no additional cost. Please confirm your delivery address so we can ship it promptly.\\n\\nQuillback Outdoor support\"}",
+   "seconds": 8.3
+  },
+  "32801997557b6f91780d3407": {
+   "text": "{\"topic\":\"unclear\",\"urgent\":false,\"subject\":\"Unclear request\"}",
+   "seconds": 2.5
+  },
+  "5dd198b5f05a9fa70045bf8b": {
+   "text": "{\"topic\":\"billing\",\"urgent\":false,\"subject\":\"Deposit concern after returning tent with stain\"}",
+   "seconds": 4.9
+  },
+  "afd4bca5678485f6af940556": {
+   "text": "{\"reply\":\"We’ll review the return details to determine if the stain is considered damage. If it is, a charge may apply after we send you photos and receive your confirmation. Otherwise, your $60 deposit will be released within two business days. Quillback Outdoor support\"}",
+   "seconds": 7.9
+  },
+  "ff31c431d9cbc3182fa49442": {
+   "text": "{\"topic\":\"returns\",\"urgent\":false,\"subject\":\"Return unopen lantern\"}",
+   "seconds": 2.9
+  },
+  "ec8b8aa98f918bad67f01d32": {
+   "text": "{\"reply\":\"I’m sorry for any confusion, but we can’t issue a refund or ship the lantern until you start the return through your order page and print the prepaid label. Once the item arrives back to us, the refund will be processed within five business days. If you need help starting the return, let me know! \\n\\nQuillback Outdoor support\"}",
+   "seconds": 6.6
+  },
+  "6c002d404aa3d4299d7ef9ae": {
+   "text": "{\"vendor\":\"Bramble Point of Sale\",\"notice_days\":{ \"value\":\"90\", \"quote\":\"To cancel, the customer must send written notice at least ninety (90) days before the end of the term.\" }, \"renews\":{\"value\":\"yes\",\"quote\":\"At the end of each term this agreement renews automatically for another twelve months.\"},\"price_rise\":{\"value\":\"7\",\"quote\":\"Fees may increase annually by up to 7% at the vendor's choice.\"},\"payment_days\":{\"value\":\"30\",\"quote\":\"Invoices are payable within 30 days of receipt.\"},\"data_sharing\":{\"value\":\"yes\",\"quote\":\"The vendor may use transaction data to train and improve its artificial intelligence models.\"},\"liability_cap\":{\"value\":\"not found\",\"quote\":\"\"}}",
+   "seconds": 20.7
+  },
+  "2cae21c200f4d17bb4970299": {
+   "text": "{\n  \"vendor\": \"Lantern Lane Cleaning\",\n  \"notice_days\": {\n    \"value\": \"30\",\n    \"quote\": \"\\\"Either party may end this agreement by giving 30 days of written notice.\\\"\"\n  },\n  \"renews\": {\n    \"value\": \"no\",\n    \"quote\": \"\\\"This agreement ends on its end date and does not renew unless both parties sign a new one.\\\"\"\n  },\n  \"price_rise\": {\n    \"value\": \"4\",\n    \"quote\": \"\\\"Yearly fee adjustments will not exceed 4% of the fees then in effect.\\\"\"\n  },\n  \"payment_days\": {\n    \"value\": \"45\",\n    \"quote\": \"\\\"Payment is due 45 days after the invoice date.\\\"\"\n  },\n  \"data_sharing\": {\n    \"value\": \"no\",\n    \"quote\": \"\\\"The vendor will not share customer data with third parties or use it to train machine learning models.\\\"\"\n  },\n  \"liability_cap\": {\n    \"value\": \"no\",\n    \"quote\": \"\\\"Nothing in this agreement limits the vendor's liability for its own negligence.\\\"\"\n  }\n}",
+   "seconds": 14.8
+  },
+  "c8270b602b3954c98d8b1222": {
+   "text": "{\"subject\":\"Weekly Operations Update\",\"body\":\"We opened {opened} requests this week, more than the {opened_before} the week before.\\nWe closed {closed} requests, fewer than the {opened} we opened.\\nThere are {still_open} requests still open.\\nThe most common topic is {top_topic}, with {top_count} requests.\"}",
+   "seconds": 10.3
+  },
+  "407ee54721c81b317b93675a": {
+   "text": "{\"subject\":\"Weekly Operations Update\",\"body\":\"We opened {opened} requests this week, more than the {opened_before} the week before.\\nWe closed {closed} requests this week, equal to the number we opened.\\nThere are still {still_open} requests open.\\nThe most common topic is {top_topic}, with {top_count} requests.\"}",
+   "seconds": 9.2
+  },
+  "8cdc59977cb1cbd2ecc33787": {
+   "text": "{\"subject\":\"Weekly Operations Update\",\"body\":\"We opened {opened} requests this week, more than the {opened_before} the week before.\\nWe closed {closed} requests, more than we opened.\\nThere are still {still_open} requests open.\\nThe most common topic is {top_topic} with {top_count} requests.\"}",
+   "seconds": 8.6
+  },
+  "57f0d2961000dd917ef9382d": {
+   "text": "{\"subject\":\"Weekly Request Summary\",\"body\":\"We opened {opened} requests this week, the same as the {opened_before} the week before.\\nWe opened more requests than the {closed} we closed this week.\\nThere are still {still_open} requests open.\\nThe most common topic is {top_topic}, with {top_count} requests.\"}",
+   "seconds": 23.5
+  },
+  "0409e960948f909667854756": {
+   "text": "{\"subject\":\"Weekly Operations Summary\",\"body\":\"We opened {opened} requests this week, the same as the {opened_before} the week before.\\nWe closed {closed} requests this week, the same number as we opened.\\nThere are {still_open} requests still open.\\nThe most common topic is {top_topic}, with {top_count} requests.\"}",
+   "seconds": 10.3
+  },
+  "0840ce8b30a7d6eabcd7c541": {
+   "text": "{\"subject\":\"Weekly Operations Update\",\"body\":\"We opened {opened} requests this week, equal to the {opened_before} the week before.\\nWe closed {closed} requests, more than the {opened} we opened.\\nThere are {still_open} requests still open.\\nThe most common topic is {top_topic} with {top_count} requests.\"}",
+   "seconds": 8.9
+  },
+  "a876fda681ccfcdf828f20c0": {
+   "text": "{\"subject\":\"Weekly Operations Update\",\"body\":\"We opened {opened} requests this week, fewer than the {opened_before} the week before.\\nWe opened more requests than we closed.\\nThere are {still_open} requests still open.\\nThe most common topic is {top_topic}, with {top_count} requests.\"}",
+   "seconds": 10.3
+  },
+  "79ba50a73d1a09a46a10deb3": {
+   "text": "{\"subject\":\"Weekly Operations Update\",\"body\":\"We opened {opened} requests this week, fewer than the {opened_before} the week before.\\nWe closed {closed} requests this week, the same number as we opened.\\nThere are {still_open} requests still open.\\nThe most common topic is {top_topic}, with {top_count} requests.\"}",
+   "seconds": 10.7
+  },
+  "92ac0de0e800c938aea55b57": {
+   "text": "{\"subject\":\"Weekly Operations Update\",\"body\":\"We opened {opened} requests this week, fewer than the {opened_before} the week before.\\nWe closed {closed} requests this week, more than the {opened} we opened.\\nThere are still {still_open} requests open.\\nThe most common topic is {top_topic} with {top_count} requests.\"}",
+   "seconds": 9.2
+  }
+ }
+}
