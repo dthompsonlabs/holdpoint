@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.27"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -18,7 +18,7 @@ classifiers = [
   "Topic :: Software Development :: Testing",
 ]
 dependencies = [
-  "fastapi>=0.170.1,<1",
+  "fastapi>=0.170.2,<1",
   "httpx>=0.29.0,<1",
   "pydantic>=2.14.4,<3",
   "pydantic-settings>=2.10,<3",
